@@ -1,0 +1,13 @@
+Apache Kafka with MySQL and Sync Elasticsearch
+    - Kafka Connect
+    - Docker
+
+    -> Start docker-compose of kafkaconnect-mysql-elasticsearch\docker-compose.yaml
+
+    -> Create .properties conectors
+        - es-skink.properties
+        - mysql.properties
+
+    -> Upload "Connect" configs in control-center
+
+    -> Test INSERT, UPDATE and DELETE in mysql

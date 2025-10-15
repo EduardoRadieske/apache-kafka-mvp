@@ -1,0 +1,37 @@
+# 🧠 Apache Kafka Docker Examples
+
+This repository contains minimal and practical **Kafka** setups using **Docker Compose**, covering basic usage and connector integrations.
+
+---
+
+## 📂 Projects
+
+### 1. **Kafka Cluster (Hello World)**
+Simple Kafka + Zookeeper environment with producer/consumer examples.
+
+📁 Path: `kafka-cluster/`  
+🧰 Includes:
+- Topic creation commands  
+- Producer & consumer examples  
+
+---
+
+### 2. **Kafka Connect with MySQL & Elasticsearch**
+MVP integration using **Kafka Connect** to sync **MySQL** → **Elasticsearch** via topics.
+
+📁 Path: `kafkaconnect-mysql-elasticsearch/`  
+🧰 Includes:
+- MySQL source connector  
+- Elasticsearch sink connector  
+- Docker Compose setup  
+
+---
+
+## 🚀 Requirements
+- Docker & Docker Compose  
+- Basic knowledge of Kafka commands  
+
+---
+
+## 🧩 Goal
+Provide ready-to-run **Kafka Docker examples** for learning, testing, and quick integration demos.
